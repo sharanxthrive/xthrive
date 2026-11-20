@@ -7,6 +7,7 @@ import styles from "./site.module.css";
 type FormState = {
   name: string;
   phone: string;
+  email: string;
   interest: string;
   message: string;
 };
@@ -17,6 +18,7 @@ type SubmitStatus = "idle" | "saving" | "submitted";
 const initialState: FormState = {
   name: "",
   phone: "",
+  email: "",
   interest: "",
   message: "",
 };
@@ -30,6 +32,12 @@ const validateForm = (form: FormState): FormErrors => {
 
   if (!form.phone.trim()) {
     errors.phone = "Phone number is required.";
+  }
+
+  if (!form.email.trim()) {
+    errors.email = "Email address is required.";
+  } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
+    errors.email = "Please enter a valid email address.";
   }
 
   if (!form.interest) {
@@ -136,6 +144,19 @@ export function LeadForm({
           onChange={(value) => {
             setForm((current) => ({ ...current, phone: value }));
             setErrors((current) => ({ ...current, phone: undefined }));
+          }}
+        />
+
+        <Field
+          id="email"
+          label={content.emailLabel || "Email Address (required)"}
+          type="email"
+          value={form.email}
+          autoComplete="email"
+          error={errors.email}
+          onChange={(value) => {
+            setForm((current) => ({ ...current, email: value }));
+            setErrors((current) => ({ ...current, email: undefined }));
           }}
         />
 

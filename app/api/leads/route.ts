@@ -3,6 +3,7 @@ import { NextRequest, NextResponse } from "next/server";
 type LeadPayload = {
   name?: unknown;
   phone?: unknown;
+  email?: unknown;
   interest?: unknown;
   message?: unknown;
   source?: unknown;
@@ -31,6 +32,7 @@ export async function POST(request: NextRequest) {
   const lead = {
     name: cleanField(payload.name),
     phone: cleanField(payload.phone),
+    email: cleanField(payload.email),
     interest: cleanField(payload.interest),
     message: cleanField(payload.message),
     source: cleanField(payload.source) || "website",
@@ -38,8 +40,12 @@ export async function POST(request: NextRequest) {
     submittedAt: new Date().toISOString(),
   };
 
-  if (!lead.name || !lead.phone || !lead.interest) {
-    return NextResponse.json({ error: "Name, phone, and interest are required." }, { status: 400 });
+  if (!lead.name || !lead.phone || !lead.email || !lead.interest) {
+    return NextResponse.json({ error: "Name, phone, email, and interest are required." }, { status: 400 });
+  }
+
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lead.email)) {
+    return NextResponse.json({ error: "A valid email address is required." }, { status: 400 });
   }
 
   const webhookUrl = process.env.GOOGLE_SHEETS_WEBHOOK_URL;

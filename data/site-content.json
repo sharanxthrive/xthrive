@@ -92,6 +92,7 @@
   "leadForm": {
     "nameLabel": "Full Name",
     "phoneLabel": "Phone Number",
+    "emailLabel": "Email Address (required)",
     "interestLabel": "What are you interested in?",
     "interestPlaceholder": "Select an option",
     "messageLabel": "Message (optional)",
