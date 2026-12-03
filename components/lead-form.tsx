@@ -10,6 +10,7 @@ type FormState = {
   email: string;
   interest: string;
   message: string;
+  location: string;
 };
 
 type FormErrors = Partial<Record<keyof FormState, string>>;
@@ -21,10 +22,15 @@ const initialState: FormState = {
   email: "",
   interest: "",
   message: "",
+  location: "",
 };
 
-const validateForm = (form: FormState): FormErrors => {
+const validateForm = (form: FormState, needsLocation: boolean, locationError?: string): FormErrors => {
   const errors: FormErrors = {};
+
+  if (needsLocation && !form.location) {
+    errors.location = locationError || "Please pick a gym.";
+  }
 
   if (!form.name.trim()) {
     errors.name = "Full name is required.";
@@ -66,7 +72,8 @@ export function LeadForm({
   const onSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
 
-    const nextErrors = validateForm(form);
+    const locationOptions: { value: string; label: string; note?: string }[] = content.locationOptions || [];
+    const nextErrors = validateForm(form, locationOptions.length > 0, content.locationError);
     setErrors(nextErrors);
     setSubmitError("");
 
@@ -122,6 +129,36 @@ export function LeadForm({
   return (
     <form className={styles.leadForm} onSubmit={onSubmit} noValidate>
       <div className={styles.formGrid}>
+        {content.locationOptions?.length ? (
+          <fieldset className={styles.locationPicker} aria-describedby={errors.location ? `${source}-location-error` : undefined}>
+            <legend className={styles.locationPickerLegend}>{content.locationLabel || "Which gym?"}</legend>
+            <div className={styles.locationPickerRow}>
+              {content.locationOptions.map((option: { value: string; label: string; note?: string }) => (
+                <label key={option.value} className={styles.locationOption}>
+                  <input
+                    type="radio"
+                    name={`${source}-location`}
+                    value={option.value}
+                    checked={form.location === option.value}
+                    onChange={() => {
+                      setForm((current) => ({ ...current, location: option.value }));
+                      setErrors((current) => ({ ...current, location: undefined }));
+                    }}
+                  />
+                  <span className={styles.locationOptionBox}>
+                    <strong>{option.label}</strong>
+                    {option.note ? <span>{option.note}</span> : null}
+                  </span>
+                </label>
+              ))}
+            </div>
+            {errors.location ? (
+              <p id={`${source}-location-error`} className={styles.formError}>
+                {errors.location}
+              </p>
+            ) : null}
+          </fieldset>
+        ) : null}
         <Field
           id="name"
           label={content.nameLabel}

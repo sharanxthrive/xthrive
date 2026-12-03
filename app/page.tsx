@@ -10,6 +10,7 @@ import {
   ContactSection,
   FaqSection,
   FooterSection,
+  LocationsSection,
   PersonalTrainingSection,
   ResultsSection,
   ReviewsSection,
@@ -45,6 +46,30 @@ const localBusinessSchema = {
   },
   hasMap:
     "https://www.google.com/maps/search/?api=1&query=XTHRIVE%20-%20Strength%20%26%20Conditioning%20Gym%20%7C%20HSR%20Layout%2C%204th%20Floor%2C%20No.%20446%2C%2017th%20Cross%20Road%2C%20above%20HDFC%20Bank%2C%20Sector%204%2C%20HSR%20Layout%2C%20Bengaluru%2C%20Karnataka%20560102&query_place_id=ChIJl6KwODIVrjsRwi-ypmbvw_U",
+};
+
+const indiranagarSchema = {
+  "@context": "https://schema.org",
+  "@type": ["GymOrHealthClub", "LocalBusiness"],
+  name: "Xthrive Indiranagar",
+  alternateName: "Xthrive Functional Fitness Indiranagar",
+  description:
+    "Xthrive Indiranagar is the second Xthrive strength and conditioning gym in Bengaluru, opening 4 January 2027. Coached group classes, progressive strength programming and personal training, from complete beginner to competitive athlete.",
+  url: "https://xthrive.in/#locations",
+  telephone: "+91-91803-69391",
+  email: "info@xthrive.in",
+  priceRange: "₹₹",
+  image: "https://xthrive.in/og-image.jpg",
+  logo: "https://xthrive.in/logo.png",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "4th Floor, 664, 100 Feet Rd, next to Karachi Bakery, Defence Colony, Indiranagar",
+    addressLocality: "Bengaluru",
+    addressRegion: "Karnataka",
+    postalCode: "560038",
+    addressCountry: "IN",
+  },
+  hasMap: "https://www.google.com/maps/search/?api=1&query=XJGR%2BWC%20Bengaluru%2C%20Karnataka",
 };
 
 const faqSchema = {
@@ -165,10 +190,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "Where is Xthrive HSR located?",
+      name: "Where is Xthrive located?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Xthrive HSR is at 4th Floor, No. 446, 17th Cross Road, above HDFC Bank, Sector 4, HSR Layout, Bengaluru, Karnataka 560102. Easily accessible from main HSR Layout roads and close to Koramangala and Bellandur.",
+        text: "Xthrive has two gyms in Bengaluru. Xthrive HSR is at 4th Floor, No. 446, 17th Cross Road, above HDFC Bank, Sector 4, HSR Layout, Bengaluru, Karnataka 560102, close to Koramangala and Bellandur. Xthrive Indiranagar opens on 4 January 2027 at 4th Floor, 664, 100 Feet Road, next to Karachi Bakery, Defence Colony, Indiranagar, Bengaluru, Karnataka 560038.",
       },
     },
   ],
@@ -198,6 +223,10 @@ export default async function HomePage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(indiranagarSchema) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
@@ -275,15 +304,21 @@ export default async function HomePage() {
         </div>
       </section>
 
+      <LocationsSection content={content.locations} />
       <PersonalTrainingSection content={content.personalTraining} />
       <AboutSection content={content.about} />
       <ResultsSection content={content.results} />
       <ClassesSection content={content.classes} />
       <ReviewsSection content={reviews} />
       <CommunitySection content={content.community} />
-      <ContactSection content={content.contact} leadForm={content.leadForm} site={content.site} />
+      <ContactSection
+        content={content.contact}
+        leadForm={content.leadForm}
+        site={content.site}
+        locations={content.locations}
+      />
       <FaqSection content={content.faq} />
-      <FooterSection content={content.footer} site={content.site} />
+      <FooterSection content={content.footer} site={content.site} locations={content.locations} />
     </main>
   );
 }
