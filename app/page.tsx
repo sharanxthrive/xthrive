@@ -44,6 +44,20 @@ const localBusinessSchema = {
     latitude: 12.9121,
     longitude: 77.6446,
   },
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "05:30",
+      closes: "21:00",
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: "Saturday",
+      opens: "06:00",
+      closes: "13:00",
+    },
+  ],
   hasMap:
     "https://www.google.com/maps/search/?api=1&query=XTHRIVE%20-%20Strength%20%26%20Conditioning%20Gym%20%7C%20HSR%20Layout%2C%204th%20Floor%2C%20No.%20446%2C%2017th%20Cross%20Road%2C%20above%20HDFC%20Bank%2C%20Sector%204%2C%20HSR%20Layout%2C%20Bengaluru%2C%20Karnataka%20560102&query_place_id=ChIJl6KwODIVrjsRwi-ypmbvw_U",
 };
@@ -69,6 +83,20 @@ const indiranagarSchema = {
     postalCode: "560038",
     addressCountry: "IN",
   },
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "05:30",
+      closes: "21:00",
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: "Saturday",
+      opens: "06:00",
+      closes: "13:00",
+    },
+  ],
   hasMap: "https://www.google.com/maps/search/?api=1&query=XJGR%2BWC%20Bengaluru%2C%20Karnataka",
 };
 

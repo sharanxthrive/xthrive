@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     url: siteUrl,
     images: [
       {
-        url: "/og-image.svg",
+        url: "/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Xthrive gym promotional banner",
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: siteTitle,
     description: siteDescription,
-    images: ["/og-image.svg"],
+    images: ["/og-image.jpg"],
   },
   other: {
     "geo.region": "IN-KA",
