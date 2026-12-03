@@ -4,9 +4,9 @@ import Script from "next/script";
 import "./globals.css";
 
 const siteUrl = "https://xthrive.in/";
-const siteTitle = "Xthrive HSR | Strength & Conditioning Gym in HSR Layout";
+const siteTitle = "Xthrive | Strength & Conditioning Gym in HSR Layout & Indiranagar, Bengaluru";
 const siteDescription =
-  "Xthrive is HSR Layout's favourite functional fitness, strength & conditioning gym. Coached classes for beginners and advanced athletes.";
+  "Xthrive is Bengaluru's favourite functional fitness, strength & conditioning gym, in HSR Layout and Indiranagar. Coached classes for beginners and advanced athletes.";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -39,6 +39,10 @@ export const metadata: Metadata = {
     "gym in HSR Layout",
     "personal training HSR Bangalore",
     "Xthrive HSR",
+    "gym in Indiranagar",
+    "strength conditioning gym Indiranagar",
+    "functional fitness Indiranagar Bangalore",
+    "Xthrive Indiranagar",
   ],
   alternates: {
     canonical: "/",
@@ -50,7 +54,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    siteName: "Xthrive HSR",
+    siteName: "Xthrive",
     title: siteTitle,
     description: siteDescription,
     url: siteUrl,
@@ -59,7 +63,7 @@ export const metadata: Metadata = {
         url: "/og-image.svg",
         width: 1200,
         height: 630,
-        alt: "Xthrive HSR gym promotional banner",
+        alt: "Xthrive gym promotional banner",
       },
     ],
   },
@@ -71,7 +75,7 @@ export const metadata: Metadata = {
   },
   other: {
     "geo.region": "IN-KA",
-    "geo.placename": "HSR Layout, Bengaluru, Karnataka",
+    "geo.placename": "HSR Layout and Indiranagar, Bengaluru, Karnataka",
     "geo.position": "12.9121;77.6446",
     ICBM: "12.9121, 77.6446",
   },

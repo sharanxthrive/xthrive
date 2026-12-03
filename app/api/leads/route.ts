@@ -6,11 +6,17 @@ type LeadPayload = {
   email?: unknown;
   interest?: unknown;
   message?: unknown;
+  location?: unknown;
   source?: unknown;
   page?: unknown;
 };
 
 const MAX_FIELD_LENGTH = 1000;
+
+const LOCATION_NAMES: Record<string, string> = {
+  hsr: "HSR Layout",
+  indiranagar: "Indiranagar",
+};
 
 const cleanField = (value: unknown) => {
   if (typeof value !== "string") {
@@ -29,12 +35,18 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: "Invalid JSON payload." }, { status: 400 });
   }
 
+  const location = cleanField(payload.location);
+  const locationName = Object.hasOwn(LOCATION_NAMES, location) ? LOCATION_NAMES[location] : "";
+  const message = cleanField(payload.message);
+
   const lead = {
     name: cleanField(payload.name),
     phone: cleanField(payload.phone),
     email: cleanField(payload.email),
     interest: cleanField(payload.interest),
-    message: cleanField(payload.message),
+    location: locationName,
+    // The gym is also written into the message so it shows even where the sheet has no "location" column.
+    message: locationName ? `[${locationName}]${message ? ` ${message}` : ""}` : message,
     source: cleanField(payload.source) || "website",
     page: cleanField(payload.page),
     submittedAt: new Date().toISOString(),

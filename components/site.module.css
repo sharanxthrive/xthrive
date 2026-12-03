@@ -2696,3 +2696,192 @@
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
+
+/* Locations (HSR Layout + Indiranagar) */
+.locationsSection {
+  padding: 4rem 0 4.5rem;
+  background: white;
+}
+
+.locationsHeader {
+  max-width: 36rem;
+  margin-bottom: 2.5rem;
+}
+
+.locationsGrid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.locationCard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  padding: 2rem 1.5rem;
+  background: var(--brand-offwhite);
+  border: 1px solid var(--brand-border);
+  color: var(--brand-black);
+}
+
+.locationCardDark {
+  background: var(--brand-nearblack);
+  border-color: var(--brand-nearblack);
+  color: white;
+}
+
+.locationCardHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.locationName {
+  margin: 0;
+  font-family: var(--font-host-grotesk);
+  font-size: clamp(1.75rem, 4vw, 2.1rem);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.locationStatus {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--teal-light);
+  color: #8cc4c4;
+  font-family: var(--font-chivo-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.locationStatusSoon {
+  border-color: #d86140;
+  background: #d86140;
+  color: #1a1a1a;
+}
+
+.locationAddress,
+.locationHours {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--brand-body);
+}
+
+.locationCardDark .locationAddress,
+.locationCardDark .locationHours {
+  color: rgb(255 255 255 / 78%);
+}
+
+.locationCtas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.contactLocation {
+  display: block;
+  margin-bottom: 0.9rem;
+}
+
+.contactLocation:last-child {
+  margin-bottom: 0;
+}
+
+.locationPicker {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.locationPickerLegend {
+  padding: 0;
+  margin-bottom: 0.6rem;
+  color: var(--teal);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.locationPickerRow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.locationOption {
+  position: relative;
+  display: block;
+  cursor: pointer;
+}
+
+.locationOption input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.locationOptionBox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-height: 3.5rem;
+  padding: 0.65rem 0.85rem;
+  border: 2px solid var(--brand-border);
+  background: white;
+  color: var(--brand-black);
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.locationOptionBox strong {
+  font-family: var(--font-host-grotesk);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.locationOptionBox span {
+  font-size: 0.75rem;
+  color: var(--brand-body);
+}
+
+.locationOption input:checked + .locationOptionBox {
+  border-color: var(--teal-dark);
+  background: var(--teal-dark);
+  color: white;
+}
+
+.locationOption input:checked + .locationOptionBox span {
+  color: rgb(255 255 255 / 85%);
+}
+
+.locationOption input:focus-visible + .locationOptionBox {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+  .locationsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .locationCard {
+    padding: 2.5rem;
+  }
+}
+
+.locationBtnOutlineDark {
+  border-color: var(--brand-black);
+  color: var(--brand-black);
+}
+
+.locationBtnOutlineDark:hover {
+  border-color: var(--brand-black);
+  background: var(--brand-black);
+  color: white;
+}
