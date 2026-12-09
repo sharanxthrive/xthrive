@@ -4,7 +4,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: "https://xthrive.in/",
-      lastModified: new Date("2026-12-03"),
+      lastModified: new Date("2026-12-09"),
       changeFrequency: "weekly",
       priority: 1,
     },

@@ -1,13 +1,12 @@
 # Xthrive
 
-> Xthrive is a coached strength and conditioning gym in Bengaluru, India, with two locations: HSR Layout (open now) and Indiranagar (opening 4 January 2027). Every class is coached from start to finish, with structured programming for complete beginners through to competitive lifters. Rated 4.9 on Google at HSR Layout.
+> Xthrive is a coached strength and conditioning gym in Bengaluru, India, in HSR Layout. Every class is coached from start to finish, with structured programming for complete beginners through to competitive lifters. Rated 4.9 on Google at HSR Layout.
 
-## Locations
+## Location
 
-- **Xthrive HSR Layout** (open): 4th Floor, No. 446, 17th Cross Rd, above HDFC Bank, Sector 4, HSR Layout, Bengaluru, Karnataka 560102. Close to Koramangala and Bellandur.
-- **Xthrive Indiranagar** (opening 4 January 2027): 4th Floor, 664, 100 Feet Rd, next to Karachi Bakery, Defence Colony, Indiranagar, Bengaluru, Karnataka 560038.
+- **Xthrive HSR Layout**: 4th Floor, No. 446, 17th Cross Rd, above HDFC Bank, Sector 4, HSR Layout, Bengaluru, Karnataka 560102. Close to Koramangala and Bellandur.
 
-## Hours (both locations)
+## Hours
 
 - Monday to Friday: 5:30 AM to 9 PM
 - Saturday: 6 AM to 1 PM
@@ -26,7 +25,7 @@
 ## Good to know
 
 - Beginners are welcome; most members started with no gym experience.
-- Free trial classes are available at both locations.
+- Free trial classes are available.
 - About half the members are women, and the coaching team includes women coaches.
 - Nutrition guidance is included with membership.
 - Members with injuries or back issues can train with scaled programming; an in-house physiotherapist is available for consultation.

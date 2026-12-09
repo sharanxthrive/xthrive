@@ -395,81 +395,7 @@ export function CommunitySection({ content }: { content: any }) {
   );
 }
 
-export function LocationsSection({ content }: { content: any }) {
-  return (
-    <section id="locations" className={styles.locationsSection} aria-label="Xthrive locations">
-      <div className={styles.container}>
-        <div className={styles.locationsHeader} data-reveal data-reveal-state="hidden">
-          <div className={styles.sectionLabel}>{content.sectionLabel}</div>
-          <h2 className={styles.sectionTitle}>
-            {content.titleLines.map((line: string) => (
-              <span key={line}>
-                {line}
-                <br />
-              </span>
-            ))}
-          </h2>
-          <p className={styles.mutedText}>{content.intro}</p>
-        </div>
-
-        <div className={styles.locationsGrid}>
-          {content.items.map((item: any, index: number) => (
-            <article
-              key={item.id}
-              className={`${styles.locationCard} ${index === 0 ? styles.locationCardDark : ""}`}
-              data-reveal
-              data-reveal-state="hidden"
-              data-reveal-delay={index > 0 ? String(index) : undefined}
-            >
-              <div className={styles.locationCardHead}>
-                <h3 className={styles.locationName}>{item.name}</h3>
-                <span className={`${styles.locationStatus} ${index === 0 ? "" : styles.locationStatusSoon}`}>
-                  {item.status}
-                </span>
-              </div>
-              <p className={styles.locationAddress}>
-                {item.addressLine1}
-                <br />
-                {item.addressLine2}
-              </p>
-              <p className={styles.locationHours}>
-                {item.hours.map((line: string) => (
-                  <span key={line}>
-                    {line}
-                    <br />
-                  </span>
-                ))}
-              </p>
-              <div className={styles.locationCtas}>
-                <ActionLink action={item.primaryAction} className={index === 0 ? styles.btnPrimary : styles.btnDark}>
-                  {item.primaryAction.label}
-                </ActionLink>
-                <ActionLink
-                  action={item.directionsAction}
-                  className={index === 0 ? styles.btnOutlineLight : `${styles.btnOutline} ${styles.locationBtnOutlineDark}`}
-                >
-                  {item.directionsAction.label}
-                </ActionLink>
-              </div>
-            </article>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-export function ContactSection({
-  content,
-  leadForm,
-  site,
-  locations,
-}: {
-  content: any;
-  leadForm: any;
-  site: any;
-  locations?: any;
-}) {
+export function ContactSection({ content, leadForm, site }: { content: any; leadForm: any; site: any }) {
   const whatsappUrl = new URL(site.whatsappAction.url);
   whatsappUrl.search = "";
 
@@ -511,33 +437,15 @@ export function ContactSection({
 
             <address className={styles.addressList}>
               <ContactItem icon={<LocationIcon />} label={content.addressLabel}>
-                {locations?.items?.length ? (
-                  <>
-                    {locations.items.map((item: any) => (
-                      <span key={item.id} className={styles.contactLocation}>
-                        <strong>{item.name}</strong>
-                        <br />
-                        {item.addressLine1}
-                        <br />
-                        {item.addressLine2}
-                        <br />
-                        <ActionLink action={item.directionsAction} className={styles.contactTextLink}>
-                          {item.directionsAction.label} →
-                        </ActionLink>
-                      </span>
-                    ))}
-                  </>
-                ) : (
-                  <>
-                    {site.addressLine1}
-                    <br />
-                    {site.addressLine2}
-                    <br />
-                    <ActionLink action={content.addressCta} className={styles.contactTextLink}>
-                      {content.addressCta.label}
-                    </ActionLink>
-                  </>
-                )}
+                <>
+                  {site.addressLine1}
+                  <br />
+                  {site.addressLine2}
+                  <br />
+                  <ActionLink action={content.addressCta} className={styles.contactTextLink}>
+                    {content.addressCta.label}
+                  </ActionLink>
+                </>
               </ContactItem>
 
               <ContactItem icon={<PhoneIcon />} label={content.phoneLabel}>
@@ -612,7 +520,7 @@ export function FaqSection({ content }: { content: any }) {
   );
 }
 
-export function FooterSection({ content, site, locations }: { content: any; site: any; locations?: any }) {
+export function FooterSection({ content, site }: { content: any; site: any }) {
   return (
     <footer className={styles.footer} role="contentinfo">
       <div className={styles.container}>
@@ -665,21 +573,11 @@ export function FooterSection({ content, site, locations }: { content: any; site
           <div>
             <div className={styles.footerHeading}>Contact</div>
             <ul className={styles.footerList}>
-              {locations?.items?.length ? (
-                locations.items.map((item: any) => (
-                  <li key={item.id}>
-                    <ActionLink action={item.directionsAction} className={styles.footerLink}>
-                      {`${item.name}: ${item.addressLine1}, ${item.addressLine2}`}
-                    </ActionLink>
-                  </li>
-                ))
-              ) : (
-                <li>
-                  <ActionLink action={site.whatsappAction.type === "external-link" ? { ...site.whatsappAction, url: site.mapUrl, label: site.addressLine2 } : site.whatsappAction} className={styles.footerLink}>
-                    {`${site.addressLine1}, ${site.addressLine2}`}
-                  </ActionLink>
-                </li>
-              )}
+              <li>
+                <ActionLink action={site.whatsappAction.type === "external-link" ? { ...site.whatsappAction, url: site.mapUrl, label: site.addressLine2 } : site.whatsappAction} className={styles.footerLink}>
+                  {`${site.addressLine1}, ${site.addressLine2}`}
+                </ActionLink>
+              </li>
               <li>
                 <a href={site.phoneLink} className={styles.footerLink}>
                   {site.phoneDisplay}

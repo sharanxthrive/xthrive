@@ -1,15 +1,15 @@
 {
   "site": {
-    "name": "Xthrive",
+    "name": "Xthrive HSR",
     "logoSrc": "/logo.png",
-    "logoAlt": "Xthrive",
+    "logoAlt": "Xthrive HSR",
     "phoneDisplay": "9180369391",
     "phoneLink": "tel:+919180369391",
     "email": "info@xthrive.in",
     "addressLine1": "4th Floor, No. 446, 17th Cross Rd, above HDFC Bank, Sector 4, HSR Layout",
     "addressLine2": "Bengaluru, Karnataka 560102",
-    "copyrightText": "© 2026 Xthrive · HSR Layout · Indiranagar · Bengaluru",
-    "footerMeta": "Strength & Conditioning Gym · Functional Fitness · HSR Layout · Indiranagar · Bengaluru",
+    "copyrightText": "© 2026 Xthrive HSR · 4th Floor, No. 446, 17th Cross Rd, above HDFC Bank, Sector 4, HSR Layout, Bengaluru, Karnataka 560102",
+    "footerMeta": "Strength & Conditioning Gym · Functional Fitness · HSR Layout · Bengaluru",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=XTHRIVE%20-%20Strength%20%26%20Conditioning%20Gym%20%7C%20HSR%20Layout%2C%204th%20Floor%2C%20No.%20446%2C%2017th%20Cross%20Road%2C%20above%20HDFC%20Bank%2C%20Sector%204%2C%20HSR%20Layout%2C%20Bengaluru%2C%20Karnataka%20560102&query_place_id=ChIJl6KwODIVrjsRwi-ypmbvw_U",
     "mapEmbedUrl": "https://maps.google.com/maps?q=XTHRIVE%20-%20Strength%20%26%20Conditioning%20Gym%20%7C%20HSR%20Layout%2C%204th%20Floor%2C%20No.%20446%2C%2017th%20Cross%20Road%2C%20above%20HDFC%20Bank%2C%20Sector%204%2C%20HSR%20Layout%2C%20Bengaluru%2C%20Karnataka%20560102&z=16&output=embed",
     "instagramAction": {
@@ -41,14 +41,6 @@
           "type": "section-link",
           "label": "Classes",
           "sectionId": "services"
-        }
-      },
-      {
-        "label": "Locations",
-        "action": {
-          "type": "section-link",
-          "label": "Locations",
-          "sectionId": "locations"
         }
       },
       {
@@ -129,31 +121,17 @@
         "value": "enquiry",
         "label": "General Enquiry"
       }
-    ],
-    "locationLabel": "Which gym?",
-    "locationOptions": [
-      {
-        "value": "hsr",
-        "label": "HSR Layout",
-        "note": "Open now"
-      },
-      {
-        "value": "indiranagar",
-        "label": "Indiranagar",
-        "note": "Opening 4 Jan"
-      }
-    ],
-    "locationError": "Please pick a gym."
+    ]
   },
   "hero": {
     "posterImage": "/image-placeholder.svg",
-    "locationText": "HSR Layout · Indiranagar · Bengaluru",
+    "locationText": "HSR Layout · Bengaluru",
     "titleLines": [
       "Strength.",
       "Community,"
     ],
     "accentLine": "Relentless.",
-    "subtitle": "Bengaluru's favourite functional fitness gym. Now in HSR Layout and Indiranagar.",
+    "subtitle": "HSR Layout's favourite functional fitness gym",
     "ratingText": "4.9 on Google · 120+ Reviews",
     "scrollText": "Scroll to explore",
     "actions": [
@@ -166,64 +144,6 @@
         "type": "external-link",
         "label": "Talk to Our Coach",
         "url": "tel:+919180369391"
-      }
-    ]
-  },
-  "locations": {
-    "sectionLabel": "Our locations",
-    "titleLines": [
-      "Find a gym",
-      "near you."
-    ],
-    "intro": "Xthrive has two gyms in Bengaluru. Both run the same classes with the same coaching. Pick the one closest to you.",
-    "items": [
-      {
-        "id": "hsr",
-        "name": "HSR Layout",
-        "status": "Open now",
-        "addressLine1": "4th Floor, No. 446, 17th Cross Rd, above HDFC Bank, Sector 4, HSR Layout",
-        "addressLine2": "Bengaluru, Karnataka 560102",
-        "hours": [
-          "Mon–Fri: 5:30 AM – 9 PM",
-          "Saturday: 6 AM – 1 PM",
-          "Sunday: Closed"
-        ],
-        "mapUrl": "https://www.google.com/maps/search/?api=1&query=XTHRIVE%20-%20Strength%20%26%20Conditioning%20Gym%20%7C%20HSR%20Layout%2C%204th%20Floor%2C%20No.%20446%2C%2017th%20Cross%20Road%2C%20above%20HDFC%20Bank%2C%20Sector%204%2C%20HSR%20Layout%2C%20Bengaluru%2C%20Karnataka%20560102&query_place_id=ChIJl6KwODIVrjsRwi-ypmbvw_U",
-        "primaryAction": {
-          "type": "open-modal",
-          "label": "Book a trial at HSR",
-          "modalId": "lead-capture"
-        },
-        "directionsAction": {
-          "type": "external-link",
-          "label": "Get directions",
-          "url": "https://www.google.com/maps/search/?api=1&query=XTHRIVE%20-%20Strength%20%26%20Conditioning%20Gym%20%7C%20HSR%20Layout%2C%204th%20Floor%2C%20No.%20446%2C%2017th%20Cross%20Road%2C%20above%20HDFC%20Bank%2C%20Sector%204%2C%20HSR%20Layout%2C%20Bengaluru%2C%20Karnataka%20560102&query_place_id=ChIJl6KwODIVrjsRwi-ypmbvw_U",
-          "newTab": true
-        }
-      },
-      {
-        "id": "indiranagar",
-        "name": "Indiranagar",
-        "status": "Opening 4 January 2027",
-        "addressLine1": "4th Floor, 664, 100 Feet Rd, next to Karachi Bakery, Defence Colony, Indiranagar",
-        "addressLine2": "Bengaluru, Karnataka 560038",
-        "hours": [
-          "Mon–Fri: 5:30 AM – 9 PM",
-          "Saturday: 6 AM – 1 PM",
-          "Sunday: Closed"
-        ],
-        "mapUrl": "https://www.google.com/maps/search/?api=1&query=XJGR%2BWC%20Bengaluru%2C%20Karnataka",
-        "primaryAction": {
-          "type": "open-modal",
-          "label": "Join the founding list",
-          "modalId": "lead-capture"
-        },
-        "directionsAction": {
-          "type": "external-link",
-          "label": "Get directions",
-          "url": "https://www.google.com/maps/search/?api=1&query=XJGR%2BWC%20Bengaluru%2C%20Karnataka",
-          "newTab": true
-        }
       }
     ]
   },
@@ -653,7 +573,7 @@
       "Let's talk."
     ],
     "intro": "We reply within a few hours. No spam, no pressure.",
-    "addressLabel": "Addresses",
+    "addressLabel": "Address",
     "addressCta": {
       "type": "external-link",
       "label": "Get Directions →",
@@ -752,16 +672,8 @@
     ]
   },
   "footer": {
-    "brandCopy": "Bengaluru's favourite functional fitness & strength conditioning gym, in HSR Layout and Indiranagar. Rated 4.9★ on Google at HSR Layout.",
+    "brandCopy": "HSR Layout's favourite functional fitness & strength conditioning gym. Rated 4.9★ on Google.",
     "quickLinks": [
-      {
-        "label": "Locations",
-        "action": {
-          "type": "section-link",
-          "label": "Locations",
-          "sectionId": "locations"
-        }
-      },
       {
         "label": "Group Classes",
         "action": {
