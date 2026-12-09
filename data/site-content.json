@@ -132,7 +132,7 @@
     ],
     "accentLine": "Relentless.",
     "subtitle": "HSR Layout's favourite functional fitness gym",
-    "ratingText": "4.9 on Google · 120+ Reviews",
+    "ratingText": "4.9 on Google · 40+ Reviews",
     "scrollText": "Scroll to explore",
     "actions": [
       {
@@ -444,14 +444,47 @@
   "reviews": {
     "sectionLabel": "What HSR Says",
     "title": "Rated 4.9 ★ on Google",
-    "intro": "Read what our members say on Google.",
+    "intro": "40+ reviews from members on Google.",
     "googleAction": {
       "type": "external-link",
-      "label": "Read our reviews on Google →",
+      "label": "Rated 4.9 ★ on Google · Read all the reviews →",
       "url": "https://www.google.com/maps/search/?api=1&query=XTHRIVE%20-%20Strength%20%26%20Conditioning%20Gym%20%7C%20HSR%20Layout%2C%204th%20Floor%2C%20No.%20446%2C%2017th%20Cross%20Road%2C%20above%20HDFC%20Bank%2C%20Sector%204%2C%20HSR%20Layout%2C%20Bengaluru%2C%20Karnataka%20560102&query_place_id=ChIJl6KwODIVrjsRwi-ypmbvw_U",
       "newTab": true
     },
-    "items": []
+    "items": [
+      {
+        "initial": "S",
+        "name": "Subramanian M",
+        "date": "Google review",
+        "color": "#4A8C8C",
+        "rating": 5,
+        "body": "A decision I'll never regret! I joined XTHRIVE about 6 months ago, right after talking to Coach Sharan, and honestly I haven't regretted it once. If I had to pick one good thing I did this year, it's joining this gym. The coaches are really friendly and supportive. They actually watch how you're training and keep correcting your posture, which helped me a lot. I came in as a total beginner, and within a few months I was lifting weights I never thought I could. Even I was surprised. I can feel the difference in my daily life too. My strength, stamina and mobility have all gone up, and people who see me every day have started saying I look fitter. Big thanks to all the coaches. You don't find trainers this good and this passionate everywhere. Really glad I found this place."
+      },
+      {
+        "initial": "G",
+        "name": "Gaurav Khemka",
+        "date": "Google review",
+        "color": "#3D7576",
+        "rating": 5,
+        "body": "I have been training with Xthrive for over a year. They have the absolute best of coaches and provide personalised attention to each and every one of us. The training plan is well structured and has helped me hit my fitness benchmarks. Sharan has also built a wonderful community with great folks that pushes you to make it to the gym everyday."
+      },
+      {
+        "initial": "S",
+        "name": "Shantanu Ghosh",
+        "date": "Google review",
+        "color": "#111111",
+        "rating": 5,
+        "body": "My first conversation with Coach Sharan over a call left a lasting impression - his exceptional listening skills truly stood out. Although I'd worked out at this gym before he joined and built the XThrive brand, his arrival brought a fresh, methodical training perspective that elevated the entire experience. XThrive is more than just a fitness destination - it's a journey to becoming a recreational athlete. The coaches are attentive, supportive, and push you to improve with each session. I had the pleasure of taking personal training sessions with Sharan, which were incredibly insightful. It's like getting a practical education, where you learn by applying concepts to your training rather than just reading about them. What sets this gym apart is the dedication of the coaches (Sharan and Anjana) and the positive atmosphere. You're not here to grind yourself to exhaustion; you're here to become a better version of yourself, and leave feeling uplifted every day. Highly recommend!"
+      },
+      {
+        "initial": "R",
+        "name": "Rajagopal Hariharan",
+        "date": "Google review",
+        "color": "#4A8C8C",
+        "rating": 5,
+        "body": "Xthrive HSR has been my training ground for the last six months, and it has been an amazing journey. The main thing that really sets this gym apart is its exceptional training style, focusing on the mastery of proper lifting techniques. Sharan and team are serious about teaching technique & fundamentals so that every movement is done safely and correctly. I have really enjoyed the journey through many styles of training, from calisthenics to Olympic lifting, to traditional strength training with squats and deadlifts. This holistic training has advanced my strength, functional fitness and improved my confidence. I achieved a significant improvement in my Half Marathon PB by adding strength training into my running schedule. I am very grateful for the guidance and encouragement given by the coaches during my journey. Their knowledge has been integral to my advancement in building functional strength and honing my technique. I would recommend this gym to anyone who is interested in a technique and progression focused training environment."
+      }
+    ]
   },
   "community": {
     "sectionLabel": "Gallery",
