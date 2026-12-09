@@ -444,42 +444,14 @@
   "reviews": {
     "sectionLabel": "What HSR Says",
     "title": "Rated 4.9 ★ on Google",
-    "intro": "120+ verified reviews from members in HSR Layout, Bengaluru",
+    "intro": "Read what our members say on Google.",
     "googleAction": {
-      "type": "open-modal",
-      "label": "Rated 4.9 ★ on Google · Read all 120+ reviews →",
-      "modalId": "lead-capture"
+      "type": "external-link",
+      "label": "Read our reviews on Google →",
+      "url": "https://www.google.com/maps/search/?api=1&query=XTHRIVE%20-%20Strength%20%26%20Conditioning%20Gym%20%7C%20HSR%20Layout%2C%204th%20Floor%2C%20No.%20446%2C%2017th%20Cross%20Road%2C%20above%20HDFC%20Bank%2C%20Sector%204%2C%20HSR%20Layout%2C%20Bengaluru%2C%20Karnataka%20560102&query_place_id=ChIJl6KwODIVrjsRwi-ypmbvw_U",
+      "newTab": true
     },
-    "items": [
-      {
-        "initial": "R",
-        "name": "Rahul M.",
-        "date": "2 months ago",
-        "color": "#4A8C8C",
-        "body": "Best decision I made this year. The coaches are knowledgeable, the programming is solid, and the community makes you feel like you belong from day one."
-      },
-      {
-        "initial": "S",
-        "name": "Sanya T.",
-        "date": "5 months ago",
-        "color": "#3D7576",
-        "body": "I was completely new to functional fitness and walked in nervous. The coaches are patient, smart about scaling movements, and genuinely invested in your progress. Six months later I'm unrecognisable."
-      },
-      {
-        "initial": "V",
-        "name": "Vikram N.",
-        "date": "1 month ago",
-        "color": "#111111",
-        "body": "The Saturday Barbell Club is worth the membership alone. Coach Sharan's programming is the most thoughtful I've come across. Consistent, progressive, and actually explained. Strength has gone up every cycle."
-      },
-      {
-        "initial": "A",
-        "name": "Ananya R.",
-        "date": "3 months ago",
-        "color": "#4A8C8C",
-        "body": "I've tried 4 gyms in Bangalore over 3 years. Nothing came close to this. It's not just the workouts — it's the way the coaches invest in you. After the first month I stopped looking for anything else."
-      }
-    ]
+    "items": []
   },
   "community": {
     "sectionLabel": "Gallery",

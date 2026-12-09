@@ -324,6 +324,7 @@ export function ReviewsSection({ content }: { content: any }) {
           <p className={styles.mutedText}>{content.intro}</p>
         </div>
 
+        {content.items.length > 0 ? (
         <div className={styles.reviewsGrid}>
           {content.items.map((review: any, index: number) => (
             <article
@@ -353,6 +354,7 @@ export function ReviewsSection({ content }: { content: any }) {
             </article>
           ))}
         </div>
+        ) : null}
 
         <div className={styles.centerCta} data-reveal data-reveal-state="hidden">
           <ActionLink action={content.googleAction} className={styles.googleLink}>
