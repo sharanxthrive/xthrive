@@ -133,6 +133,15 @@
   color: white;
 }
 
+:where(button).navIconLink,
+:where(button).mobileSocialLink {
+  appearance: none;
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+  cursor: pointer;
+}
+
 .navIconLink {
   width: 2.25rem;
   height: 2.25rem;
@@ -2196,8 +2205,16 @@
   line-height: 1.7;
 }
 
-.successCta {
+.successActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
   margin-top: 1.5rem;
+}
+
+.successActions > * {
+  flex: 1 1 12rem;
 }
 
 .faqItems {

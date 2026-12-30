@@ -112,9 +112,16 @@ export function LeadForm({
         </div>
         <h3 className={styles.successTitle}>{content.successTitle}</h3>
         <p className={styles.successText}>{content.successText}</p>
-        <ActionLink action={content.successAction} className={`${styles.btnPrimary} ${styles.successCta}`}>
-          {content.successAction.label}
-        </ActionLink>
+        <div className={styles.successActions}>
+          {content.successCallAction ? (
+            <ActionLink action={content.successCallAction} className={styles.btnPrimary}>
+              {content.successCallAction.label}
+            </ActionLink>
+          ) : null}
+          <ActionLink action={content.successAction} className={styles.btnDark}>
+            {content.successAction.label}
+          </ActionLink>
+        </div>
       </div>
     );
   }

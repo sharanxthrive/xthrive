@@ -6,6 +6,12 @@ import Image from "next/image";
 import { ActionLink } from "@/components/action-link";
 import styles from "./site.module.css";
 
+const talkAction = {
+  type: "open-modal" as const,
+  label: "Talk to a coach",
+  modalId: "lead-capture",
+};
+
 export function Navbar({ content, site }: { content: any; site: any }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -58,9 +64,9 @@ export function Navbar({ content, site }: { content: any; site: any }) {
           >
             <InstagramIcon />
           </ActionLink>
-          <a href={site.phoneLink} aria-label={`Call ${site.name}`} className={styles.navIconLink}>
+          <ActionLink action={talkAction} ariaLabel="Talk to a coach" className={styles.navIconLink}>
             <PhoneIcon />
-          </a>
+          </ActionLink>
           <span className={styles.navDivider} aria-hidden="true" />
           <ActionLink action={content.ctaAction} className={styles.btnPrimary}>
             {content.ctaAction.label}
@@ -99,18 +105,18 @@ export function Navbar({ content, site }: { content: any; site: any }) {
             >
               <InstagramIcon />
             </ActionLink>
-            <a
-              href={site.phoneLink}
+            <ActionLink
+              action={talkAction}
               className={styles.mobileSocialLink}
-              aria-label={`Call ${site.name}`}
+              ariaLabel="Talk to a coach"
               onClick={() => setMenuOpen(false)}
             >
               <PhoneIcon />
-            </a>
+            </ActionLink>
             <ActionLink
-              action={site.whatsappAction}
+              action={talkAction}
               className={styles.mobileSocialLink}
-              ariaLabel={`WhatsApp ${site.name}`}
+              ariaLabel="Message a coach"
               onClick={() => setMenuOpen(false)}
             >
               <WhatsAppIcon />
