@@ -29,7 +29,7 @@
     "whatsappAction": {
       "type": "external-link",
       "label": "WhatsApp",
-      "url": "https://wa.me/919180369391",
+      "url": "https://wa.me/918951049082",
       "newTab": true
     }
   },
@@ -79,7 +79,7 @@
     "action": {
       "type": "external-link",
       "label": "Chat on WhatsApp",
-      "url": "https://wa.me/919180369391?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20Xthrive%20HSR",
+      "url": "https://wa.me/918951049082?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20Xthrive%20HSR",
       "newTab": true
     }
   },
@@ -118,7 +118,7 @@
     "successAction": {
       "type": "external-link",
       "label": "Chat on WhatsApp",
-      "url": "https://wa.me/919180369391",
+      "url": "https://wa.me/918951049082",
       "newTab": true
     },
     "options": [
@@ -129,6 +129,10 @@
       {
         "value": "personal-training",
         "label": "Personal Training"
+      },
+      {
+        "value": "rehab",
+        "label": "Rehab"
       },
       {
         "value": "enquiry",
@@ -608,7 +612,7 @@
     "whatsappCta": {
       "type": "external-link",
       "label": "Chat with us directly →",
-      "url": "https://wa.me/919180369391",
+      "url": "https://wa.me/918951049082",
       "newTab": true
     },
     "hoursLabel": "Class Hours",
