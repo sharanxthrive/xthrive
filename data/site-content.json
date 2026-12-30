@@ -87,9 +87,9 @@
     "modalId": "lead-capture",
     "delayMs": 45000,
     "sectionLabel": "Start Here",
-    "title": "Book your first session.",
-    "text": "Leave your details and the team will get back within a few hours.",
-    "bookText": "Want to skip the wait?",
+    "title": "Talk to a coach.",
+    "text": "Tell us what you're looking for. Then call or WhatsApp us straight away, or we'll get back to you within a few hours.",
+    "bookText": "Know what you want?",
     "bookAction": {
       "type": "external-link",
       "label": "Pick a day and time yourself →",
@@ -109,10 +109,15 @@
     "errorText": "We couldn't save your details. Please try again or WhatsApp us directly.",
     "note": "We reply within a few hours · No spam, no pressure",
     "successTitle": "You're in.",
-    "successText": "We'll be in touch within a few hours. If it's urgent, WhatsApp us directly.",
+    "successText": "We have your details. Talk to us now, or we'll be in touch within a few hours.",
+    "successCallAction": {
+      "type": "external-link",
+      "label": "Call Us Now",
+      "url": "tel:+918951049082"
+    },
     "successAction": {
       "type": "external-link",
-      "label": "WhatsApp Us",
+      "label": "Chat on WhatsApp",
       "url": "https://wa.me/919180369391",
       "newTab": true
     },
@@ -150,9 +155,9 @@
         "newTab": true
       },
       {
-        "type": "external-link",
+        "type": "open-modal",
         "label": "Talk to Our Coach",
-        "url": "tel:+918951049082"
+        "modalId": "lead-capture"
       }
     ]
   },
@@ -176,9 +181,9 @@
       "newTab": true
     },
     "secondaryAction": {
-      "type": "external-link",
+      "type": "open-modal",
       "label": "Talk to a Coach",
-      "url": "tel:+918951049082"
+      "modalId": "lead-capture"
     },
     "visual": {
       "mainImage": "/images/gallery/4.jpg",
