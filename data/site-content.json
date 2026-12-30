@@ -3,8 +3,8 @@
     "name": "Xthrive HSR",
     "logoSrc": "/logo.png",
     "logoAlt": "Xthrive HSR",
-    "phoneDisplay": "9180369391",
-    "phoneLink": "tel:+919180369391",
+    "phoneDisplay": "89510 49082",
+    "phoneLink": "tel:+918951049082",
     "email": "info@xthrive.in",
     "addressLine1": "4th Floor, No. 446, 17th Cross Rd, above HDFC Bank, Sector 4, HSR Layout",
     "addressLine2": "Bengaluru, Karnataka 560102",
@@ -143,7 +143,7 @@
       {
         "type": "external-link",
         "label": "Talk to Our Coach",
-        "url": "tel:+919180369391"
+        "url": "tel:+918951049082"
       }
     ]
   },
@@ -168,7 +168,7 @@
     "secondaryAction": {
       "type": "external-link",
       "label": "Talk to a Coach",
-      "url": "tel:+919180369391"
+      "url": "tel:+918951049082"
     },
     "visual": {
       "mainImage": "/images/gallery/4.jpg",
