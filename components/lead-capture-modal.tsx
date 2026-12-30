@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { ActionLink } from "@/components/action-link";
 import { LeadForm } from "@/components/lead-form";
 import styles from "@/components/site.module.css";
 
@@ -109,6 +110,12 @@ export function LeadCaptureModal({
             {content.title}
           </h2>
           <p className={styles.leadCaptureText}>{content.text}</p>
+          {content.bookAction && !redirectUrl ? (
+            <p className={styles.leadCaptureText}>
+              {content.bookText}{" "}
+              <ActionLink action={content.bookAction} className={styles.contactTextLink} />
+            </p>
+          ) : null}
         </div>
 
         <LeadForm

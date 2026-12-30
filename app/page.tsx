@@ -115,10 +115,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "Do you offer a free trial class at Xthrive HSR?",
+      name: "Can I book a trial session at Xthrive HSR?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, we offer free trial classes at Xthrive HSR Layout. Book your free trial through WhatsApp or the form on this page. You'll train alongside regular members and get a genuine feel for the programming, community, and coaching quality.",
+        text: "Yes. Pick a day and a class yourself at book.xthrive.in, or WhatsApp us and we'll book you in. You'll train alongside regular members and get a genuine feel for the programming, community, and coaching quality.",
       },
     },
     {
