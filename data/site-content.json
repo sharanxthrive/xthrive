@@ -69,9 +69,10 @@
       }
     ],
     "ctaAction": {
-      "type": "open-modal",
-      "label": "Get Started",
-      "modalId": "lead-capture"
+      "type": "external-link",
+      "label": "Book a Trial Session",
+      "url": "https://book.xthrive.in",
+      "newTab": true
     }
   },
   "floatingWhatsapp": {
@@ -87,7 +88,14 @@
     "delayMs": 45000,
     "sectionLabel": "Start Here",
     "title": "Book your first session.",
-    "text": "Leave your details and the team will get back within a few hours."
+    "text": "Leave your details and the team will get back within a few hours.",
+    "bookText": "Want to skip the wait?",
+    "bookAction": {
+      "type": "external-link",
+      "label": "Pick a day and time yourself →",
+      "url": "https://book.xthrive.in",
+      "newTab": true
+    }
   },
   "leadForm": {
     "nameLabel": "Full Name",
@@ -136,9 +144,10 @@
     "scrollText": "Scroll to explore",
     "actions": [
       {
-        "type": "open-modal",
-        "label": "Get Started",
-        "modalId": "lead-capture"
+        "type": "external-link",
+        "label": "Book a Trial Session",
+        "url": "https://book.xthrive.in",
+        "newTab": true
       },
       {
         "type": "external-link",
@@ -161,9 +170,10 @@
       "Technique feedback, progress tracking, and practical nutrition guidance"
     ],
     "primaryAction": {
-      "type": "open-modal",
+      "type": "external-link",
       "label": "Book Personal Training",
-      "modalId": "lead-capture"
+      "url": "https://book.xthrive.in",
+      "newTab": true
     },
     "secondaryAction": {
       "type": "external-link",
@@ -289,11 +299,12 @@
         "label": "First Class"
       }
     ],
-    "footerText": "Not sure which class is right for you? Our coaches will guide you — book a free drop-in and try it before you commit.",
+    "footerText": "Not sure which class is right for you? Our coaches will guide you — book a trial session and see how we train.",
     "footerAction": {
-      "type": "open-modal",
-      "label": "Book a Free Drop-In →",
-      "modalId": "lead-capture"
+      "type": "external-link",
+      "label": "Book a Trial Session →",
+      "url": "https://book.xthrive.in",
+      "newTab": true
     },
     "items": [
       {
@@ -368,9 +379,10 @@
         "description": "Unlock your body's hidden potential. We train joints through controlled internal and external rotations, end-range strength, and activation work. This is the lever to resolve common neck, hips and back issues, while building stronger, more efficient movement.",
         "ctaStyle": "primary",
         "action": {
-          "type": "open-modal",
-          "label": "Book a Class →",
-          "modalId": "lead-capture"
+          "type": "external-link",
+          "label": "Book a Trial Session →",
+          "url": "https://book.xthrive.in",
+          "newTab": true
         },
         "image": "/images/group_classes/mobility_edited.png",
         "alt": "Mobility group class at Xthrive HSR Layout Bangalore",
@@ -384,9 +396,10 @@
         "description": "Our most loved class. Every Saturday, a dedicated room of lifters shows up for technique work, heavy cycles, and PR attempts. From your first squat to your heaviest deadlift, this is where the strongest community in HSR Layout comes alive.",
         "ctaStyle": "primary",
         "action": {
-          "type": "open-modal",
-          "label": "Reserve Your Spot →",
-          "modalId": "lead-capture"
+          "type": "external-link",
+          "label": "Book a Trial Session →",
+          "url": "https://book.xthrive.in",
+          "newTab": true
         },
         "image": "/images/group_classes/saturday_barbelle_club.png",
         "alt": "Saturday Barbell Club at Xthrive HSR Layout gym Bangalore",
@@ -639,8 +652,8 @@
         "answer": "Memberships at Xthrive HSR Layout are priced in line with other premium strength and conditioning gyms in Bengaluru, with monthly, quarterly, half-yearly, and annual options. Pricing reflects what you get: small group classes, qualified coaches, structured programming, and unlimited training across functional fitness, calisthenics, Olympic weightlifting, weight training, endurance, and strength and conditioning. We don't run discount sales or lock-in tactics. For current pricing and active offers, WhatsApp us or fill out the form on this page and we'll send you the full plan within the day."
       },
       {
-        "question": "Do you offer a free trial class at Xthrive HSR?",
-        "answer": "Yes, we offer free trial classes at Xthrive HSR Layout. Book your free trial through WhatsApp or the form on this page. You'll train alongside regular members, be coached exactly as they are, and get a genuine feel for the programming, community, and coaching quality across functional fitness, calisthenics, or strength and conditioning, depending on the class slot you pick. There's no hard sell at the end. If it's the right fit, you'll know."
+        "question": "Can I book a trial session at Xthrive HSR?",
+        "answer": "Yes. Pick a day and a class yourself at book.xthrive.in, or WhatsApp us and we'll book you in. You'll train alongside regular members, be coached exactly as they are, and get a genuine feel for the programming, community, and coaching quality across functional fitness, calisthenics, or strength and conditioning, depending on the class slot you pick. There's no hard sell at the end. If it's the right fit, you'll know."
       },
       {
         "question": "What should I bring to my first class?",
